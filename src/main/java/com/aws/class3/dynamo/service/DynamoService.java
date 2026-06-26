@@ -14,7 +14,7 @@ public class DynamoService {
 
     private final DynamoDbClient dynamoDbClient;
 
-    private static final String TABLE_NAME = "academia-java-aws";
+    private static final String TABLE_NAME = "assurance_aws_curso";
 
     public DynamoService(DynamoDbClient dynamoDbClient) {
         this.dynamoDbClient = dynamoDbClient;
